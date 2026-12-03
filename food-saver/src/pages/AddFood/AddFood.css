@@ -1,0 +1,200 @@
+.addfood{
+    max-width: 500px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transition: 0.3s;
+}
+.addfood:hover{
+    box-shadow:0 5px 15px rgba(0,0,0,0.9);
+    transform: translateY(-5px);
+
+}
+.page{
+    background: #f1faf1;
+    padding: 80px 20px;
+    text-align: center;
+}
+.addfood h2{
+    color: #2e7d32;
+    font-size: 32px;
+    text-align: center;
+}
+.addfood p{
+    color: #555;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.addfood label{
+    font-size: 15px;
+    font-weight: 600;
+    color: #2e7d32;
+}
+.addfood input,
+.addfood select
+{
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+.addfood input:focus,
+.addfood select:focus{
+    border-color: #2e7d32;
+    box-shadow: 0 0 5px rgba(46, 125, 50, 0.3);
+}
+.addfood button{
+    padding: 10px;
+    background: #43a047;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.addfood button:hover{
+    background: #2e7d32;
+    transform: translateY(-2px);
+}
+.foodlist{
+    max-width: 600px;
+    width: 90%;
+    margin: 50px auto;
+}
+.foodlist h3{
+    color: #2e7d32;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.foodcard{
+    background: #ffffff;
+    border-left: 6px solid #43a047;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.foodcard h4{
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+.foodcard p{
+    color: #555;
+    margin: 6px 0;
+}
+.foodcard button{
+    margin-top: 15px;
+    padding: 8px 16px;
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.foodcard button:first-of-type{
+    background: #43a047;
+    color: white;
+    margin-right: 10px;
+}
+.foodcard button:first-of-type:hover{
+    background: #2ed372;
+    transform: translateY(-2px);
+}
+.foodcard button:hover{
+    background: #c62828;
+    transform: translateY(-2px);
+}
+.foodcard button:last-of-type{
+    background: #e53935;
+    color: white;
+}
+.foodcard button:last-of-type:hover{
+    background: #c62828;
+    transform: translateY(-2px);
+}
+.searchbox{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+.searchbox input{
+    width: 100%;
+    max-width: 350px;
+    padding: 12px 18px;
+    border-radius: 5px;
+    border:2px solid #319436;
+    color: gray;
+    font-size: 20px;
+    background: #f5faf6;
+    outline: none;
+    transition: 0.3s;
+}
+.searchbox input:focus{
+    border-color: #2e7d32;
+    box-shadow: 0 0 8px rgba(49, 148, 54, 0.3);
+}
+.searchbox input::placeholder{
+    color: #888;
+}
+.page select{
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 0 auto 30px;
+    display: block;
+    border-radius: 6px;
+    border: 2px solid #319436;
+    background: white;
+    font-size: 16px;
+}
+@media(max-width:600px){
+    .page{
+        padding: 40px 15px;
+    }
+    .addfood{
+        padding: 20px;
+    }
+    .addfood h2{
+        font-size: 26px;
+    }
+    .searchbox input{
+        font-size: 16px;
+    }
+    .foodcard{
+        padding: 15px;
+    }
+    .foodcard button{
+        width: 100%;
+    }
+    .addfood button{
+        width: 100%;
+    }
+
+}
+.emptystate{
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    background:#ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.emptystate h3{
+    color: #42a947;
+    margin-bottom: 10px;
+}
+.emptystate p{
+    color: #888;
+}

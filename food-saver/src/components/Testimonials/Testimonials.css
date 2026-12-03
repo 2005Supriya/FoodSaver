@@ -1,0 +1,33 @@
+.testimonial{
+    min-height: 100vh;
+    padding: 80px;
+    background: #ffffff;
+    text-align: center;
+}
+.testimonial h2{
+    font-size: 40px;
+    color: #02642b;
+    margin-bottom: 20px;
+}
+.testimonial h2::after{
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: #66BB6A;
+    margin: 15px auto 0;
+    border-radius: 5px;
+}
+.testimonial p{
+    max-width: 600px;
+    margin: 0 auto 60px;
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+.testcontainer{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,52 @@
+.stepcard{
+    background: #f2faf2;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+    border-radius: 8px;
+    border-top: 5px solid #2E7D32;
+    margin-bottom: 20px;
+    padding: 10px;
+    max-width:280px;
+    min-width: 250px;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+.stepcard:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+.stepnumber{
+    width: 40px;
+    height: 40px;
+    background: #2ED372;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 23px;
+    margin: -35px auto 20px;
+    
+}
+.stepicon{
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: #2E7D32;
+    background: #daf3dc;
+    
+}
+.stepcard h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: rgb(77, 173, 77)
+}
+.stepcard p{
+    font-size: 18px;
+}

@@ -1,0 +1,167 @@
+.problem{
+    min-height: 100vh;
+    padding:50px;
+    background: #ffffff;
+    text-align: center;
+}
+.problem h2{
+    font-size: 40px;
+    color: #2E7D32;
+    margin-bottom: 20px;
+    position: relative;
+}
+.problem h2::after{
+    content:"";
+    display: block;
+    width: 150px;
+    height: 4px;
+    background: #66BB6A;
+    margin: 15px auto 0;
+    border-radius: 5px;
+}
+.problem p{
+    font-size: 20px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+.problemcards{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 60px;
+}
+.card{
+    background: rgb(244, 250, 243);
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 5px solid #2E7D32;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+    flex: 1;
+    text-align: center;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 5px 15px 30px rgba(0,0,0,0.15);
+
+}
+.card h3{
+    font-size: 23px;
+    color: #0ebe17;
+    margin-bottom: 10px;
+}
+.card p{
+    font-size: 17px;
+    color: #555;
+}
+.emoji{
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #2E7D32;
+}
+.card-btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #399f3e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.card-btn:hover{
+    background: #1B5E20;
+}
+@media(max-width:768px){
+    .problem{
+        padding: 40px 20px;
+    }
+    .problem h2{
+        font-size: 30px;
+    }
+    .problem>p{
+        font-size: 16px;
+    }
+    .problemcards{
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 40px;
+    }
+    .card{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+.modaloverlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal{
+    position: relative;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: modalOpen 0.3s ease;
+}
+.modal p{
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+}
+.closebtn{
+    position: absolute;
+    top: 8px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    color: #555;
+    cursor: pointer;
+}
+.closebtn:hover{
+    color: #e53935;
+}
+.modalbtn{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #43A047;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.modalbtn:hover{
+    background:#2E7D32;
+    transform: translateY(-2px);
+}
+@keyframes modalOpen{
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

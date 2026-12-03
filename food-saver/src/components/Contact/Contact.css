@@ -1,0 +1,59 @@
+.contact{
+    background: #f1faf1;
+    padding: 80px 20px;
+    text-align: center;
+}
+.contact h2{
+    color: green;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+.contact p{
+    color: rgb(62, 61, 61);
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    
+}
+.contactform{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+
+}
+.contactform label{
+    font-size: 18px;
+    font-weight: 600;
+    color: #2e7d32;
+    text-align: left;
+}
+.contactform input,
+.contactform textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+    width: 100%;
+
+}
+.contactform input:focus,
+.contactform textarea:focus{
+    border-color: #2e7d32;
+    box-shadow: 0 0 5px rgba(46,125,50,0.3);
+}
+.contactform button{
+    padding: 12px 24px;
+    font-size: 15px;
+    background-color: rgb(120, 209, 120);
+    border: none;
+    cursor: pointer;
+    color: #1f5322;
+    transition: 0.3s;
+}
+.contactform button:hover{
+    background-color: darkgreen;
+    color: #ffffff;
+}

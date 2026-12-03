@@ -1,0 +1,45 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: 600;
+    color: #2e7d32;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.nav-links li{
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 400;
+    transition: 0.3s;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color: #2e7d32;
+}
+.add-btn{
+    padding: 10px 20px 10px;
+    background-color: rgb(148, 233, 189);
+    color: rgb(23, 23, 23);
+    border: none;
+    border-radius: 7%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.add-btn:hover{
+    background-color: #1b5e20;
+    color: aliceblue;
+
+}
